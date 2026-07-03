@@ -1,0 +1,22 @@
+{
+  "summary": "First-finish smoke test for Movva home page. Backend /api/, /api/contact (valid + validation error) pass. Frontend hero, navbar, gallery, location (address/lat/lng/iframe/maps link), contact info links, and contact form (empty->error toast, valid->success toast + reset) all working via public URL.",
+  "tested_scope": ["frontend", "backend", "integration"],
+  "passed": [
+    "GET /api/ returns 200 with health message",
+    "POST /api/contact with valid payload returns 200 and persisted ContactMessage",
+    "POST /api/contact with invalid payload returns 422 (EmailStr + min_length validation)",
+    "Hero renders name 'Movva Sri Venkata Balaji' and Movva Village eyebrow",
+    "Navbar nav-link-location and nav-link-contact scroll to sections",
+    "Location shows address (Movva Village, Krishna District, Andhra Pradesh), lat 16.571468° N, lng 80.942948° E",
+    "location-map-iframe src contains correct coordinates; open-in-maps-link points to google.com/maps",
+    "Gallery items 0/1/2 present",
+    "contact-phone href=tel:+918985821512, contact-email href=mailto:movvarevanth8@gmail.com",
+    "Empty contact submit shows 'Please fill in every field.' error toast",
+    "Valid contact submit shows success toast 'Message sent — thank you.' and form resets"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}

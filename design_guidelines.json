@@ -1,0 +1,77 @@
+{
+  "theme_archetype": "5 (Luxury)",
+  "mode": "dark",
+  "typography": {
+    "headings": "Cormorant Garamond, serif",
+    "body": "Outfit, sans-serif",
+    "instructions": "Do NOT use Inter or standard fonts for headings. Use Cormorant Garamond with tight tracking (`tracking-tight`) for an elegant, cinematic, editorial feel. Headings should be large but max out at `text-6xl`. Small labels should be `uppercase tracking-[0.2em] text-xs`."
+  },
+  "colors": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "surface_glass": "rgba(20, 20, 20, 0.6)",
+    "primary_accent": "#C6A87C",
+    "text_primary": "#F5F5F0",
+    "text_secondary": "#A1A1AA",
+    "border_subtle": "rgba(255, 255, 255, 0.1)",
+    "instructions": "Use deeply tinted blacks, avoiding pure #000. Accent with muted warm gold (#C6A87C) to bring out the Indian heritage aesthetic in a premium way. Do NOT use purple, teal, or neon gradients. The color palette must reflect 'Quiet Luxury'."
+  },
+  "layout_spacing": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 lg:py-32",
+    "grid_strategy": "MODE A: THE TETRIS GRID for the gallery (asymmetric 12-col grid). Use wide gaps (`gap-8` to `gap-12`).",
+    "instructions": "Do NOT center everything. Use asymmetric alignments to create tension. Emphasize negative space. Use generous padding. Optical alignment over geometric."
+  },
+  "components": {
+    "Hero": {
+      "type": "Cinematic Overlay",
+      "instructions": "Full viewport height (`min-h-screen`). Use the landscape image as background. Apply a dark gradient overlay (`bg-gradient-to-b from-black/80 via-black/40 to-black`) to ensure text readability while letting the image breathe. Name 'MOVVA SRI VENKATA BALAJI' in `Cormorant Garamond text-5xl md:text-6xl font-light tracking-tight`. Subtitle/location should be uppercase tracking-widest."
+    },
+    "About": {
+      "type": "Asymmetric Split",
+      "instructions": "Use a 12-column grid. Text spans 5 columns, image spans 4 columns, leaving empty columns for tension. Provide an elegant narrative about the Movva village heritage."
+    },
+    "Gallery": {
+      "type": "Bento/Tetris Grid",
+      "instructions": "Do NOT use equal squares. Mix 3+ shapes: The Hero, The Square, The Tall. Use images of the traditional Indian home and village provided in the media section. Wrap images in `overflow-hidden rounded-sm` (keep corners relatively sharp for a luxury feel, max `rounded-md`)."
+    },
+    "Location_Map": {
+      "type": "Glassmorphism Frame",
+      "instructions": "Embed the provided Google Maps URL. Do NOT just dump the raw iframe. Wrap it in a 'Crystal Glass' container (`backdrop-blur-xl bg-black/60 border border-white/10 p-2 md:p-4 rounded-xl`) so it feels like a premium dashboard widget. Use this iframe src: `https://maps.google.com/maps?q=16.571468,80.942948&t=&z=14&ie=UTF8&iwloc=&output=embed`."
+    },
+    "Contact": {
+      "type": "Minimalist Form",
+      "instructions": "Use Shadcn `Input` and `Textarea` but strip default borders. Use `bg-transparent border-b border-white/20 rounded-none focus:border-[#C6A87C] transition-colors` for an editorial look. Include phone (8985821512) and email (movvarevanth8@gmail.com) alongside the form in a structured typography block."
+    }
+  },
+  "motion_interactions": {
+    "scroll": "Use Framer Motion for subtle fade-in-up effects (`y: 20, opacity: 0` to `y: 0, opacity: 1`) on scroll.",
+    "hover": "Images should scale subtly (`hover:scale-105 transition-transform duration-700`) within hidden-overflow containers. Buttons should have an elegant background color fill transition.",
+    "instructions": "Motion should feel slow, heavy, and deliberate, mimicking high-end cinematic transitions."
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1595433306946-233f47e4af3a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHxzb3V0aCUyMGluZGlhbiUyMHZpbGxhZ2UlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzgzMDUyNzg3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "South Indian village landscape at dawn/dusk - sweeping mountain view over fields"
+    },
+    "about_image": {
+      "url": "https://images.unsplash.com/photo-1694011772133-dc4b3ff3f24f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxzb3V0aCUyMGluZGlhbiUyMHZpbGxhZ2UlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzgzMDUyNzg3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Palm trees and rice fields - reflecting the Movva location"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1660915076159-def99bbbc1bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGluZGlhbiUyMGhvbWUlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzgzMDUyNzg3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Traditional South Indian pillared courtyard/corridor"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1767713421795-ca09a9d05c38?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwyfHxkYXJrJTIwbHV4dXJ5JTIwYXJjaGl0ZWN0dXJlJTIwd2FybSUyMGxpZ2h0fGVufDB8fHx8MTc4MzA1Mjc4N3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Warm ambient interior with velvet/glass - representing luxury indoor aesthetics"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1631562271453-dd01b12a8141?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHx0cmFkaXRpb25hbCUyMGluZGlhbiUyMGhvbWUlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzgzMDUyNzg3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Traditional heritage exterior detailing"
+      }
+    ],
+    "instructions_to_main_agent": "CRITICAL: Do not use placeholders. Use the exact URLs provided here. If you need icons, use `lucide-react`. Ensure ALL interactive elements (buttons, inputs) and key informational sections have `data-testid` attributes. Implement the Google Maps embed carefully using the iframe src provided. The design should follow an Archetype 5 (Luxury) editorial aesthetic - absolutely no purple gradients, no Inter font for headings, and no generic SaaS blocks."
+  }
+}
